@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MVVMBBasic.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:Views"
+    FlyoutBehavior="Flyout"
+    Title="MVVMBBasic">
+
+    <FlyoutItem Title="Welcome" Route="Welcome">
+        <ShellContent
+            Title="Welcome"
+            ContentTemplate="{DataTemplate views:WelcomePage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="מחשבון גיל" Route="AgeCalculator">
+        <ShellContent
+            Title="מחשבון גיל"
+            ContentTemplate="{DataTemplate views:CalcAgePage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="מחשבון מתמטי" Route="MathCalculator">
+        <ShellContent
+            Title="מחשבון מתמטי"
+            ContentTemplate="{DataTemplate views:CalculatorPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="מחשבון מטבעות" Route="CurrencyCalculator">
+        <ShellContent
+            Title="מחשבון מטבעות"
+            ContentTemplate="{DataTemplate views:CurrencyConverterPage}" />
+    </FlyoutItem>
+
+</Shell>
